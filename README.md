@@ -66,7 +66,7 @@ A curated list of OSINT (Open Source Intelligence) tools, techniques, and resour
 | [Maigret](https://github.com/soxoj/maigret) | Advanced username checker |
 | [WhatsMyName](https://whatsmyname.app/) | Username enumeration |
 | [Namechk](https://namechk.com/) | Username availability checker |
-| [UserSearch](https://usersearch.org/) | Social media username search |
+| [UserSearch](https://usersearch.com/) | Username, email and phone OSINT with integrated premium data. Some username checks need no account; full access requires an account and premium data is paid. |
 | [CheckUsernames](https://checkusernames.com/) | Multi-platform username search |
 | [Blackbird](https://github.com/p1ngul1n0/blackbird) | Username search across platforms |
 | [Social-Searcher](https://www.social-searcher.com/) | Social media search engine |
